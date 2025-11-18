@@ -1,11 +1,7 @@
 package login.and.registration;
 
-import static junit.framework.Assert.assertTrue;
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertNotEquals;
-import static org.junit.jupiter.api.Assertions.assertNotNull;
-import static org.junit.jupiter.api.Assertions.fail;
-import org.junit.jupiter.api.Test;
+import org.junit.Test;
+import static org.junit.Assert.*;
 
 public class MessageTest {
     
@@ -197,17 +193,5 @@ public class MessageTest {
         String id2 = message2.createMessageID();
         
         assertNotEquals("Message IDs should be different", id1, id2);
-    }
-
-    private void assertEquals(String first_part_should_be_2_digits, int i, int length) {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
-    }
-
-    private void assertEquals(String cell_phone_number_is_incorrectly_formatte, String result) {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
-    }
-
-    private void assertEquals(String message_length_should_be_valid, String message_ready_to_send, String checkMessageLength) {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
 }

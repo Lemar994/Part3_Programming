@@ -8,3 +8,4 @@ Kelvin|Momo|kel_1|Password1@|+27826075150
 Test|User|te_st|Password1@|+27821234567
 Test|User|te_st|Password1@|+27821234567
 Test|User|te_st|Password1@|+27821234567
+Mike|Brown|mb_1|Test123$|+27824567890
